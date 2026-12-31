@@ -1,5 +1,5 @@
 // Tên phiên bản bộ nhớ đệm (Cache) của ứng dụng
-const CACHE = "pdf-error-lookup-v2";
+const CACHE = "pdf-error-lookup-v4";
 
 // Danh sách các tệp cốt lõi của ứng dụng cần lưu ngoại tuyến
 const CORE = [
