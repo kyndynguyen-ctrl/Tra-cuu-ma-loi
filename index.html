@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10243a">
+  <meta name="description" content="Tra cứu mã lỗi máy photocopy từ tài liệu PDF, hỗ trợ ngoại tuyến.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Tra mã lỗi">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./css/style.css">
+  <title>Tra cứu mã lỗi PDF</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">⌕</span><div><strong>Tra cứu mã lỗi</strong><small>PDF Service Manual</small></div></div>
+    <span id="networkState" class="network">● Online</span>
+  </header>
+
+  <main>
+    <section class="search-panel">
+      <label for="modelSelect">Model / Tài liệu</label>
+      <select id="modelSelect"><option value="all">Tất cả model</option></select>
+      <label for="searchInput">Mã lỗi hoặc từ khóa</label>
+      <div class="search-row">
+        <input id="searchInput" type="search" inputmode="search" autocomplete="off" placeholder="Ví dụ: 010-327, Fusing, Jam">
+        <button id="clearBtn" class="clear-btn" type="button" aria-label="Xóa tìm kiếm">×</button>
+      </div>
+      <div class="actions">
+        <button id="searchBtn" class="primary" type="button">Tra cứu</button>
+        <button id="importBtn" class="secondary" type="button">＋ Thêm PDF</button>
+        <input id="pdfInput" type="file" accept="application/pdf,.pdf" multiple hidden>
+      </div>
+      <p id="statusText" class="status" aria-live="polite">Chưa có dữ liệu. Thêm một hoặc nhiều file PDF để bắt đầu.</p>
+    </section>
+
+    <section class="results-head">
+      <h1>Kết quả</h1><span id="resultCount">0 mục</span>
+    </section>
+    <section id="results" class="results" aria-live="polite">
+      <div class="empty"><div class="empty-icon">⌕</div><strong>Sẵn sàng tra cứu</strong><p>Chọn PDF tài liệu kỹ thuật để lập chỉ mục trên thiết bị.</p></div>
+    </section>
+  </main>
+
+  <footer>PDF được xử lý ngay trên thiết bị. Dữ liệu đã nhập lưu trong IndexedDB.</footer>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
