@@ -1,0 +1,15 @@
+{
+  "name": "Tra cứu mã lỗi PDF",
+  "short_name": "Tra mã lỗi",
+  "description": "Ứng dụng tra cứu mã lỗi từ tài liệu kỹ thuật PDF và hỗ trợ sử dụng ngoại tuyến trên thiết bị.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f6fa",
+  "theme_color": "#10243a",
+  "icons": [
+    {"src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
