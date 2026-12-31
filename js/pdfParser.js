@@ -1,5 +1,6 @@
-import * as pdfjsLib from "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs";
-pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.worker.min.mjs";
+const PDFJS_CDN = "https://cloudflare.com" + "/ajax/libs/pdf.js/4.10.38";
+import * as pdfjsLib from "https://cloudflare.com";
+pdfjsLib.GlobalWorkerOptions.workerSrc = `${PDFJS_CDN}/pdf.worker.min.mjs`;
 
 const CODE_RE = /^(?:\d{3}-\d{3}|\d{3}-xxx|OF-\d{2}|OF-\d{2,3})$/i;
 const normalizeSpace = s => String(s||"").replace(/\s+/g," ").trim();
